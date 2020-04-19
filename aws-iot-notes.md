@@ -24,3 +24,6 @@ https://github.com/aws/aws-iot-device-sdk-java
 
 https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-core-download-tab
 © 2020 GitHub, Inc.
+
+Install Core on EC2 instance.
+https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-device-start.html
