@@ -27,3 +27,6 @@ https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-
 
 Install Core on EC2 instance.
 https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-device-start.html
+
+Install docker on EC2 instance (prereq)
+http://vault.centos.org/centos/7.3.1611/extras/x86_64/Packages/container-selinux-2.9-4.el7.noarch.rpm
