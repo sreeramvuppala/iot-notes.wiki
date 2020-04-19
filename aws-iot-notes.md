@@ -28,4 +28,7 @@ https://docs.aws.amazon.com/greengrass/latest/developerguide/what-is-gg.html#gg-
 Install Core on EC2 instance.
 https://docs.aws.amazon.com/greengrass/latest/developerguide/gg-device-start.html
 
-Install docker on EC2 instance (prereq)
+Pre-reqs on EC2:
+1. Install docker on EC2 instance
+2. Install docker-compose on EC2 instance
+3. Install python3.7
